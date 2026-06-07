@@ -1,0 +1,15 @@
+---
+import Layout from '../layouts/Layout.astro';
+import DebtCalculator from '../components/DebtCalculator';
+---
+
+<Layout title="債務整合試算 | SmartCalc Hub">
+  <main class="container mx-auto p-8">
+    <h1 class="text-3xl font-bold mb-8">債務整合試算中心</h1>
+    <DebtCalculator client:load />
+    <div class="mt-8">
+      <p>透過整合債務，您可以大幅降低利率負擔。</p>
+      <a href="#" class="text-blue-600 underline">點擊此處了解更多債務諮詢服務</a>
+    </div>
+  </main>
+</Layout>
